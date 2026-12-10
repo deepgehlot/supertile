@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en" class="bg-[#09090b] text-white antialiased selection:bg-[#00A8E8] selection:text-white">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Details | Super Tiles &amp; Marble Pvt. Ltd.</title>
+  <meta name="description"
+    content="Detailed specifications, features, colour variants, chamfer profiles, dimensions, and FAQs for Super Tiles exterior flooring products." />
+  <meta name="theme-color" content="#00A8E8" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Poppins', 'system-ui', '-apple-system', 'sans-serif'],
+            display: ['Poppins', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Google Fonts (Poppins + JetBrains Mono) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- GSAP & ScrollTrigger + Lenis Smooth Scroll -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+
+  <style>
+    html,
+    body {
+      overscroll-behavior: none;
+      background-color: #09090b;
+    }
+
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: #09090b;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: #2c2c35;
+      border-radius: 999px;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+      background: #00A8E8;
+    }
+
+    .terminal-nav {
+      background: rgba(15, 23, 34, 0.28);
+      backdrop-filter: blur(22px) saturate(180%);
+      -webkit-backdrop-filter: blur(22px) saturate(180%);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.18);
+      transition: background 0.35s ease, border-color 0.35s ease;
+    }
+
+    .terminal-nav.scrolled {
+      background: rgba(12, 17, 26, 0.48);
+      backdrop-filter: blur(24px) saturate(180%);
+      -webkit-backdrop-filter: blur(24px) saturate(180%);
+      border-color: rgba(255, 255, 255, 0.18);
+    }
+
+    .nav-dropdown {
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(8px);
+      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .nav-item:hover .nav-dropdown {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+
+<body class="font-sans text-white overflow-x-hidden">
+
+  <!-- =========================================================
+       FLOATING FROSTED GLASS NAVIGATION
+       ========================================================= -->
+  <header class="fixed top-5 left-0 right-0 z-50 px-4 flex justify-center pointer-events-none">
+    <nav id="mainNav"
+      class="terminal-nav pointer-events-auto rounded-xl px-3.5 py-3 flex items-center gap-4 lg:gap-6 max-w-6xl w-full justify-between">
+      <a href="index.html" class="flex items-center gap-2.5 pl-1 group shrink-0">
+        <svg viewBox="0 0 260 44" class="h-7 sm:h-8 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="27" fill="#FFFFFF" font-family="'Poppins', sans-serif" font-weight="700" font-size="28"
+            letter-spacing="2">SUPER</text>
+          <text x="1" y="40" fill="rgba(255,255,255,0.78)" font-family="'Poppins', sans-serif" font-weight="600"
+            font-size="6.4" letter-spacing="1.05">PAVERS &amp; PRECAST INFRASTRUCTURE</text>
+          <g transform="translate(152, 2)">
+            <path d="M2 5 L12 3 L11 12 L1 14 Z" fill="#18181b" stroke="rgba(255,255,255,0.3)" stroke-width="0.5" />
+            <path d="M24 2 L35 0 L34 9 L23 11 Z" fill="#1C9AD6" />
+            <path d="M36 0 L47 -1 L46 8 L35 9 Z" fill="#1C9AD6" />
+            <path d="M1 15 L11 13 L10 22 L0 24 Z" fill="#18181b" stroke="rgba(255,255,255,0.3)" stroke-width="0.5" />
+            <path d="M12 13 L22 11 L21 20 L11 22 Z" fill="#18181b" stroke="rgba(255,255,255,0.3)" stroke-width="0.5" />
+            <path d="M35 10 L46 9 L45 18 L34 19 Z" fill="#1C9AD6" />
+            <path d="M0 25 L10 23 L9 32 L-1 34 Z" fill="#8DC63F" />
+            <path d="M11 23 L21 21 L20 30 L10 32 Z" fill="#18181b" stroke="rgba(255,255,255,0.3)" stroke-width="0.5" />
+            <path d="M22 21 L33 19 L32 28 L21 30 Z" fill="#18181b" stroke="rgba(255,255,255,0.3)" stroke-width="0.5" />
+            <path d="M-1 35 L9 33 L8 42 L-2 43 Z" fill="#8DC63F" />
+            <path d="M10 33 L20 31 L19 40 L9 42 Z" fill="#8DC63F" />
+            <path d="M21 31 L32 29 L31 38 L20 40 Z" fill="#18181b" stroke="rgba(255,255,255,0.3)" stroke-width="0.5" />
+            <path d="M33 29 L44 26 L43 35 L32 38 Z" fill="#18181b" stroke="rgba(255,255,255,0.3)" stroke-width="0.5" />
+          </g>
+        </svg>
+      </a>
+
+      <div id="desktopNavLinks"
+        class="hidden md:flex items-center gap-4 lg:gap-5 text-[13.5px] font-medium text-white/95">
+        <a href="index.html" data-nav="index.html"
+          class="hover:text-[#00A8E8] transition-colors whitespace-nowrap">Home</a>
+        <a href="about.html" data-nav="about.html"
+          class="hover:text-[#00A8E8] transition-colors whitespace-nowrap">About Us</a>
+        <div class="relative nav-item">
+          <a href="products.html" data-nav="products.html"
+            class="hover:text-[#00A8E8] transition-colors flex items-center gap-1 py-1 whitespace-nowrap">
+            Products <svg class="w-3.5 h-3.5 opacity-70" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+            </svg>
+          </a>
+          <div class="nav-dropdown absolute top-full left-0 pt-2 w-60">
+            <div class="rounded-xl bg-[#0F1722] border border-white/15 p-2 shadow-2xl text-xs">
+              <a href="products.html"
+                class="block px-3 py-2 rounded-lg hover:bg-[#00A8E8] hover:text-white transition-colors font-semibold">All
+                Products</a>
+              <a href="products.html?category=pavers"
+                class="block px-3 py-2 rounded-lg hover:bg-[#00A8E8] hover:text-white transition-colors">Pavers</a>
+              <a href="products.html?category=grass-paver"
+                class="block px-3 py-2 rounded-lg hover:bg-[#00A8E8] hover:text-white transition-colors">Grass Paver</a>
+              <a href="products.html?category=paving-tiles"
+                class="block px-3 py-2 rounded-lg hover:bg-[#00A8E8] hover:text-white transition-colors">Paving
+                Tiles</a>
+              <a href="products.html?category=kerb-stone"
+                class="block px-3 py-2 rounded-lg hover:bg-[#00A8E8] hover:text-white transition-colors">Kerb Stone</a>
+              <a href="products.html?category=flag-stone"
+                class="block px-3 py-2 rounded-lg hover:bg-[#00A8E8] hover:text-white transition-colors">Flag Stone</a>
+              <a href="products.html?category=concrete-roofing-tiles"
+                class="block px-3 py-2 rounded-lg hover:bg-[#00A8E8] hover:text-white transition-colors">Concrete
+                Roofing Tiles</a>
+              <a href="products.html?category=precast-products"
+                class="block px-3 py-2 rounded-lg hover:bg-[#00A8E8] hover:text-white transition-colors">Precast
+                Products</a>
+              <a href="products.html?category=innovative-products"
+                class="block px-3 py-2 rounded-lg hover:bg-[#00A8E8] hover:text-white transition-colors">Innovative
+                Products</a>
+            </div>
+          </div>
+        </div>
+        <a href="projects.html" data-nav="projects.html"
+          class="hover:text-[#00A8E8] transition-colors whitespace-nowrap">Projects</a>
+        <div class="relative nav-item">
+          <a href="guide-pavers.html" data-nav="guides"
+            class="hover:text-[#00A8E8] transition-colors flex items-center gap-1 py-1 whitespace-nowrap">
+            Guides <svg class="w-3.5 h-3.5 opacity-70" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+            </svg>
+          </a>
+          <div class="nav-dropdown absolute top-full left-0 pt-2 w-64">
+            <div class="rounded-xl bg-[#0F1722] border border-white/15 p-2 shadow-2xl text-xs">
+              <a href="guide-pavers.html"
+                class="block px-3 py-2 rounded-lg hover:bg-[#00A8E8] hover:text-white transition-colors">Installation
+                Guide - Pavers</a>
+              <a href="guide-tiles.html"
+                class="block px-3 py-2 rounded-lg hover:bg-[#00A8E8] hover:text-white transition-colors">Installation
+                Guide - Tiles</a>
+              <a href="guide-concrete-tiles.html"
+                class="block px-3 py-2 rounded-lg hover:bg-[#00A8E8] hover:text-white transition-colors">Installation
+                Guide - &amp; Concrete Tiles</a>
+            </div>
+          </div>
+        </div>
+        <a href="blog.html" data-nav="blog.html"
+          class="hover:text-[#00A8E8] transition-colors whitespace-nowrap">Blog</a>
+        <a href="faqs.html" data-nav="faqs.html"
+          class="hover:text-[#00A8E8] transition-colors whitespace-nowrap">FAQs</a>
+      </div>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <a href="index.html#quote"
+          class="hidden sm:inline-flex items-center justify-center bg-[#00A8E8] hover:bg-[#1eb8f5] text-white font-mono font-semibold text-[11px] leading-none tracking-wider uppercase px-4 py-2.5 rounded-md transition-all active:scale-95 whitespace-nowrap">
+          GET A QUOTE
+        </a>
+        <a href="contact.html"
+          class="inline-flex items-center justify-center bg-white hover:bg-neutral-200 text-black font-mono font-semibold text-[11px] leading-none tracking-wider uppercase px-4 py-2.5 rounded-md transition-all active:scale-95 whitespace-nowrap">
+          CONTACT US
+        </a>
+        <button id="mobileMenuBtn" type="button" onclick="toggleMobileMenu()" aria-label="Toggle Menu"
+          aria-expanded="false"
+          class="md:hidden w-9 h-9 rounded-md bg-white/15 hover:bg-white/25 border border-white/20 flex flex-col items-center justify-center gap-1.5 transition-all active:scale-95">
+          <span class="ham-line w-4 h-0.5 bg-white rounded-full transition-all duration-300"></span>
+          <span class="ham-line w-4 h-0.5 bg-white rounded-full transition-all duration-300"></span>
+          <span class="ham-line w-4 h-0.5 bg-white rounded-full transition-all duration-300"></span>
+        </button>
+      </div>
+    </nav>
+
+    <div id="mobileMenu"
+      class="md:hidden hidden pointer-events-auto absolute top-full left-4 right-4 mt-2.5 rounded-2xl bg-[#0c111a]/90 backdrop-blur-2xl border border-white/15 p-5 shadow-2xl">
+      <div class="flex flex-col gap-1 text-sm font-medium text-white/90">
+        <a href="index.html" onclick="toggleMobileMenu(false)"
+          class="px-3 py-2.5 rounded-lg hover:bg-white/10 hover:text-[#00A8E8]">Home</a>
+        <a href="about.html" onclick="toggleMobileMenu(false)"
+          class="px-3 py-2.5 rounded-lg hover:bg-white/10 hover:text-[#00A8E8]">About Us</a>
+        <a href="products.html" onclick="toggleMobileMenu(false)"
+          class="px-3 py-2.5 rounded-lg hover:bg-white/10 hover:text-[#00A8E8]">Products</a>
+        <a href="projects.html" onclick="toggleMobileMenu(false)"
+          class="px-3 py-2.5 rounded-lg hover:bg-white/10 hover:text-[#00A8E8]">Projects</a>
+        <a href="guide-pavers.html" onclick="toggleMobileMenu(false)"
+          class="px-3 py-2.5 rounded-lg hover:bg-white/10 hover:text-[#00A8E8]">Guide — Pavers</a>
+        <a href="guide-tiles.html" onclick="toggleMobileMenu(false)"
+          class="px-3 py-2.5 rounded-lg hover:bg-white/10 hover:text-[#00A8E8]">Guide — Tiles</a>
+        <a href="guide-concrete-tiles.html" onclick="toggleMobileMenu(false)"
+          class="px-3 py-2.5 rounded-lg hover:bg-white/10 hover:text-[#00A8E8]">Guide — Concrete Tiles</a>
+        <a href="blog.html" onclick="toggleMobileMenu(false)"
+          class="px-3 py-2.5 rounded-lg hover:bg-white/10 hover:text-[#00A8E8]">Blog</a>
+        <a href="faqs.html" onclick="toggleMobileMenu(false)"
+          class="px-3 py-2.5 rounded-lg hover:bg-white/10 hover:text-[#00A8E8]">FAQs</a>
+        <a href="contact.html" onclick="toggleMobileMenu(false)"
+          class="px-3 py-2.5 rounded-lg hover:bg-white/10 hover:text-[#00A8E8]">Contact Us</a>
+      </div>
+    </div>
+    <script>
+        (function () {
+          var p = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
+          var map = { 'product-detail.html': 'products.html', 'project-detail.html': 'projects.html', 'blog-detail.html': 'blog.html', 'guide-pavers.html': 'guides', 'guide-tiles.html': 'guides', 'guide-concrete-tiles.html': 'guides' };
+          var key = map[p] || p;
+          var el = document.querySelector('#desktopNavLinks a[data-nav="' + key + '"]');
+          if (el) { el.classList.add('text-[#00A8E8]', 'font-semibold'); }
+        })();
+    </script>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         1. DARK HERO WITH VISIBLE PAVER BACKGROUND IMAGE
+         ========================================================= -->
+    <section class="relative bg-[#09090b] pt-36 sm:pt-44 pb-14 sm:pb-20 px-6 border-b border-white/10 overflow-hidden">
+      <img src="assets/projects/2.jpg" alt="Super Tiles Product Banner"
+        class="absolute inset-0 w-full h-full object-cover opacity-80" />
+      <div class="absolute inset-0 bg-gradient-to-r from-[#09090b]/80 via-[#09090b]/45 to-[#09090b]/20"></div>
+      <div class="relative z-10 max-w-6xl mx-auto">
+        <h1 id="detailHeroTitle"
+          class="detail-hero font-display text-4xl sm:text-6xl font-semibold tracking-tight leading-tight text-white drop-shadow-lg">
+          Combi Paver
+        </h1>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         2. GALLERY + PRODUCT INFORMATION PANEL (Features / Dimensions)
+         ========================================================= -->
+    <section class="py-16 sm:py-24 px-6 bg-[#f8fafc] text-[#0c1a14]">
+      <div class="max-w-6xl mx-auto space-y-16">
+
+        <!-- Top Split: Gallery Left + Info Right -->
+        <div class="grid lg:grid-cols-12 gap-10 items-start detail-reveal">
+          <!-- Left: Main Image + Thumbnails -->
+          <div class="lg:col-span-7 space-y-4">
+            <div class="rounded-2xl overflow-hidden bg-white border border-neutral-200 shadow-lg h-80 sm:h-[430px]">
+              <img id="detailMainImg" src="" alt="Product Preview"
+                class="w-full h-full object-cover transition-all duration-500" />
+            </div>
+            <div id="detailThumbs" class="grid grid-cols-4 gap-3"></div>
+          </div>
+
+          <!-- Right: Product Info + Features/Dimensions Tabs -->
+          <div class="lg:col-span-5 bg-white rounded-2xl border border-neutral-200 p-6 sm:p-8 shadow-sm space-y-6">
+            <div>
+              <span id="detailBadge"
+                class="font-mono text-[11px] uppercase tracking-[0.2em] text-[#00A8E8] font-semibold">BESTSELLER</span>
+              <h2 id="detailTitle" class="font-display text-3xl font-semibold text-[#0c1a14] mt-1">Combi Paver</h2>
+              <p id="detailShortDesc" class="text-sm text-black/65 leading-relaxed mt-2"></p>
+            </div>
+
+            <!-- Interactive Tabs -->
+            <div class="flex gap-2 border-b border-neutral-200 pb-4">
+              <button type="button" data-tab="features"
+                class="info-tab-btn px-5 py-2.5 text-xs font-mono uppercase tracking-wider font-semibold bg-[#00A8E8] text-white rounded-lg">Features</button>
+              <button type="button" data-tab="dimensions"
+                class="info-tab-btn px-5 py-2.5 text-xs font-mono uppercase tracking-wider font-semibold bg-neutral-100 text-black/65 rounded-lg">Dimensions</button>
+            </div>
+
+            <div id="infoTabContent" class="min-h-[180px]"></div>
+
+            <div class="pt-4 border-t border-neutral-100 flex flex-wrap gap-3">
+              <button type="button" id="openEnquiryBtn"
+                class="flex-1 text-center bg-[#00A8E8] hover:bg-[#1eb8f5] text-white font-mono text-xs uppercase tracking-wider py-3.5 px-5 rounded-xl transition-all shadow-md hover:shadow-[#00A8E8]/30">
+                Enquiry / Request Quote →
+              </button>
+              <a href="products.html"
+                class="text-center border border-neutral-300 hover:border-[#00A8E8] text-[#0c1a14] font-mono text-xs uppercase tracking-wider py-3.5 px-5 rounded-xl transition-all">
+                All Products
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Variants Section -->
+        <div class="detail-reveal">
+          <div class="mb-6">
+            <span class="font-mono text-xs uppercase tracking-[0.25em] text-[#00A8E8] font-semibold">COLOUR &amp; FINISH
+              OPTIONS</span>
+            <h2 class="font-display text-2xl sm:text-3xl font-semibold mt-1">Variants</h2>
+          </div>
+          <div id="detailVariants" class="grid grid-cols-2 sm:grid-cols-4 gap-5"></div>
+        </div>
+
+        <!-- Types / Chamfer Profiles Section -->
+        <div class="detail-reveal">
+          <div class="mb-6">
+            <span class="font-mono text-xs uppercase tracking-[0.25em] text-[#8DC63F] font-semibold">EDGE
+              PROFILES</span>
+            <h2 class="font-display text-2xl sm:text-3xl font-semibold mt-1">Types</h2>
+          </div>
+          <div id="detailTypes" class="grid sm:grid-cols-2 gap-5"></div>
+        </div>
+
+        <!-- Available Dimensions / Sizes Section -->
+        <div class="detail-reveal">
+          <div class="mb-6">
+            <span class="font-mono text-xs uppercase tracking-[0.25em] text-[#00A8E8] font-semibold">MODULAR
+              FORMATS</span>
+            <h2 class="font-display text-2xl sm:text-3xl font-semibold mt-1">Dimensions &amp; Available Sizes</h2>
+          </div>
+          <div id="detailDimensionImgs" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mb-6"></div>
+          <div id="detailSizes" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3.5"></div>
+        </div>
+
+        <!-- Product FAQs Accordion Section -->
+        <div class="detail-reveal pt-4 border-t border-neutral-200">
+          <div class="mb-6">
+            <span class="font-mono text-xs uppercase tracking-[0.25em] text-[#00A8E8] font-semibold">FREQUENTLY ASKED
+              QUESTIONS</span>
+            <h2 class="font-display text-2xl sm:text-3xl font-semibold mt-1">Product FAQs</h2>
+          </div>
+          <div id="detailFaqs" class="space-y-3 max-w-4xl"></div>
+        </div>
+
+        <!-- Related Products -->
+        <div class="detail-reveal pt-8 border-t border-neutral-200">
+          <div class="flex items-end justify-between gap-4 mb-6">
+            <div>
+              <span class="font-mono text-xs uppercase tracking-[0.25em] text-[#8DC63F] font-semibold">EXPLORE
+                MORE</span>
+              <h2 class="font-display text-2xl sm:text-3xl font-semibold mt-1">Related Products</h2>
+            </div>
+            <a href="products.html"
+              class="font-mono text-xs uppercase tracking-wider text-[#00A8E8] hover:underline">View All →</a>
+          </div>
+          <div id="relatedProducts" class="grid sm:grid-cols-3 gap-6"></div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER + BELOW-FOOTER BRAND WORDMARK BANNER
+       ========================================================= -->
+  <footer id="footer" class="bg-[#050507] border-t border-white/10 py-14 px-6">
+    <div class="max-w-6xl mx-auto grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
+      <div>
+        <div class="mb-4">
+          <svg viewBox="0 0 260 44" class="h-8 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <text x="0" y="27" fill="#FFFFFF" font-family="'Poppins', sans-serif" font-weight="700" font-size="28"
+              letter-spacing="2">SUPER</text>
+            <text x="1" y="40" fill="rgba(255,255,255,0.68)" font-family="'Poppins', sans-serif" font-weight="600"
+              font-size="6.4" letter-spacing="1.05">PAVERS &amp; PRECAST INFRASTRUCTURE</text>
+            <g transform="translate(152, 2)">
+              <path d="M2 5 L12 3 L11 12 L1 14 Z" fill="#18181b" stroke="rgba(255,255,255,0.3)" stroke-width="0.5" />
+              <path d="M24 2 L35 0 L34 9 L23 11 Z" fill="#1C9AD6" />
+              <path d="M36 0 L47 -1 L46 8 L35 9 Z" fill="#1C9AD6" />
+              <path d="M1 15 L11 13 L10 22 L0 24 Z" fill="#18181b" stroke="rgba(255,255,255,0.3)" stroke-width="0.5" />
+              <path d="M12 13 L22 11 L21 20 L11 22 Z" fill="#18181b" stroke="rgba(255,255,255,0.3)"
+                stroke-width="0.5" />
+              <path d="M35 10 L46 9 L45 18 L34 19 Z" fill="#1C9AD6" />
+              <path d="M0 25 L10 23 L9 32 L-1 34 Z" fill="#8DC63F" />
+              <path d="M11 23 L21 21 L20 30 L10 32 Z" fill="#18181b" stroke="rgba(255,255,255,0.3)"
+                stroke-width="0.5" />
+              <path d="M22 21 L33 19 L32 28 L21 30 Z" fill="#18181b" stroke="rgba(255,255,255,0.3)"
+                stroke-width="0.5" />
+              <path d="M-1 35 L9 33 L8 42 L-2 43 Z" fill="#8DC63F" />
+              <path d="M10 33 L20 31 L19 40 L9 42 Z" fill="#8DC63F" />
+              <path d="M21 31 L32 29 L31 38 L20 40 Z" fill="#18181b" stroke="rgba(255,255,255,0.3)"
+                stroke-width="0.5" />
+              <path d="M33 29 L44 26 L43 35 L32 38 Z" fill="#18181b" stroke="rgba(255,255,255,0.3)"
+                stroke-width="0.5" />
+            </g>
+          </svg>
+        </div>
+        <p class="text-white/50 text-xs sm:text-sm leading-relaxed">
+          Super Tiles &amp; Marble Pvt. Ltd. manufactures a wide range of high quality Pavers, Cobbles, Kerbs, Terrazzo
+          Tiles, Roof tiles and other concrete products providing a complete exterior flooring solution.
+        </p>
+      </div>
+      <div>
+        <div class="font-mono text-xs uppercase tracking-wider text-white/40 mb-3">Product Categories</div>
+        <ul class="space-y-2 text-sm text-white/70">
+          <li><a href="products.html?category=pavers" class="hover:text-[#00A8E8]">Pavers</a></li>
+          <li><a href="products.html?category=grass-paver" class="hover:text-[#00A8E8]">Grass Paver</a></li>
+          <li><a href="products.html?category=paving-tiles" class="hover:text-[#00A8E8]">Paving Tiles</a></li>
+          <li><a href="products.html?category=innovative-products" class="hover:text-[#00A8E8]">SU-COOL &amp;
+              Innovative</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="font-mono text-xs uppercase tracking-wider text-white/40 mb-3">Quick Links</div>
+        <ul class="space-y-2 text-sm text-white/70">
+          <li><a href="index.html" class="hover:text-[#00A8E8]">Home</a></li>
+          <li><a href="about.html" class="hover:text-[#00A8E8]">About Us</a></li>
+          <li><a href="products.html" class="text-[#00A8E8]">Products</a></li>
+          <li><a href="guide-pavers.html" class="hover:text-[#00A8E8]">Installation Guides</a></li>
+          <li><a href="blog.html" class="hover:text-[#00A8E8]">Blog</a></li>
+          <li><a href="contact.html" class="hover:text-[#00A8E8]">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="font-mono text-xs uppercase tracking-wider text-white/40 mb-3">Get In Touch</div>
+        <p class="text-xs text-white/60 leading-relaxed">904, Marathon Icon, Opp. Peninsula Corporate Park, Ganpatrao
+          Kadam Marg, Lowerparel (W), Mumbai - 400013.</p>
+        <p class="text-xs text-white/75 mt-2.5"><a href="tel:+919108997242" class="hover:text-[#00A8E8]">91089 97242</a>
+          &nbsp;|&nbsp; <a href="tel:02240150045" class="hover:text-[#00A8E8]">022-40150045</a></p>
+        <p class="text-xs text-white/60 mt-1.5"><a href="mailto:srinivasbangalore@supertiles.net"
+            class="hover:text-[#00A8E8]">srinivasbangalore@supertiles.net</a></p>
+        <p class="text-xs text-white/60 mt-1"><a href="mailto:sudhakar.mody@supertiles.net"
+            class="hover:text-[#00A8E8]">sudhakar.mody@supertiles.net</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Below-Footer Oversized Wordmark Banner -->
+  <section aria-label="Super Tiles Brand Banner"
+    class="relative bg-[#000000] text-white pt-10 sm:pt-14 pb-0 px-6 overflow-hidden">
+    <div class="max-w-6xl mx-auto relative z-10 text-xs sm:text-sm leading-relaxed text-white/95 font-sans">
+      <div class="flex flex-col sm:flex-row justify-between items-start gap-6">
+        <p class="max-w-md">Super Tiles HQ, 904 Marathon Icon, Lower Parel (W),<br class="hidden sm:inline" /> Mumbai -
+          400013, India.</p>
+        <div class="flex items-center gap-2.5 shrink-0">
+          <a href="https://www.linkedin.com/company/supertiles/" aria-label="LinkedIn"
+            class="w-8 h-8 rounded-full bg-white text-[#0095D6] hover:bg-[#0F1722] hover:text-white flex items-center justify-center transition-colors shadow-sm">
+            <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24">
+              <path
+                d="M6.94 8.5H3.56V19.5H6.94V8.5ZM5.25 3.5C4.14 3.5 3.25 4.39 3.25 5.5C3.25 6.6 4.14 7.5 5.25 7.5C6.35 7.5 7.25 6.6 7.25 5.5C7.25 4.39 6.35 3.5 5.25 3.5ZM20.44 13.02C20.44 9.88 18.76 8.22 16.16 8.22C14.37 8.22 13.48 9.2 13.02 9.93V8.5H9.65C9.7 9.48 9.65 19.5 9.65 19.5H13.02V13.36C13.02 13.02 13.05 12.69 13.15 12.45C13.42 11.78 14.03 11.09 15.07 11.09C16.41 11.09 17.06 12.11 17.06 13.6V19.5H20.44V13.02Z" />
+            </svg>
+          </a>
+          <!-- <a href="#footer" aria-label="X"
+            class="w-8 h-8 rounded-full bg-white text-[#0095D6] hover:bg-[#0F1722] hover:text-white flex items-center justify-center transition-colors shadow-sm">
+            <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24">
+              <path
+                d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+            </svg>
+          </a> -->
+          <a href="https://www.instagram.com/superexternaltiles/" aria-label="Instagram"
+            class="w-8 h-8 rounded-full bg-white text-[#0095D6] hover:bg-[#0F1722] hover:text-white flex items-center justify-center transition-colors shadow-sm">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <rect x="3" y="3" width="18" height="18" rx="5" />
+              <circle cx="12" cy="12" r="4" />
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" />
+            </svg>
+          </a>
+          <a href="https://www.facebook.com/superexternaltiles" aria-label="Facebook"
+            class="w-8 h-8 rounded-full bg-white text-[#0095D6] hover:bg-[#0F1722] hover:text-white flex items-center justify-center transition-colors shadow-sm">
+            <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24">
+              <path
+                d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div class="mt-4 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2 text-white/90">
+        <p>© 2026 Super Tiles &amp; Marble Pvt. Ltd. All rights reserved.</p>
+        <p>Design and Developed by <a href="https://shapebytes.com/" target="_blank" rel="noopener noreferrer"
+            class="text-[#00A8E8] hover:underline font-medium">ShapeBytes</a></p>
+      </div>
+    </div>
+    <div class="relative z-10 mt-6 sm:mt-8 select-none pointer-events-none flex justify-center">
+      <div
+        class="font-display font-bold tracking-[-0.04em] text-[15.5vw] sm:text-[13.8vw] lg:text-[13vw] leading-[0.82] text-white/[0.11] whitespace-nowrap">
+        Super Tiles</div>
+    </div>
+    <div
+      class="pointer-events-none absolute inset-x-0 bottom-0 h-16 sm:h-24 w-full bg-gradient-to-t from-[#0095D6]/50 via-[#0095D6]/15 to-transparent z-20">
+    </div>
+  </section>
+
+  <!-- FLOATING WHATSAPP BUTTON (Centered Icon, 50% Round Circle) -->
+  <a href="https://wa.me/919108997242?text=Hello%20Super%20Tiles%2C%20I%20would%20like%20to%20enquire%20about%20this%20product."
+    target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"
+    class="group fixed bottom-5 right-5 z-50 w-14 h-14 rounded-full bg-[#25D366] hover:bg-[#1ebe5d] text-white flex items-center justify-center shadow-[0_10px_30px_rgba(37,211,102,0.4)] transition-all duration-300 hover:scale-105 active:scale-95">
+    <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24">
+      <path
+        d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.81 14.12c-.24.68-1.41 1.31-1.95 1.39-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-2.99 0-1.42.74-2.12 1.01-2.41.26-.29.58-.36.77-.36.19 0 .39.01.56.01.18 0 .42-.07.66.5.24.58.83 2.02.9 2.17.07.15.12.32.02.52-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.36 1.46.3.15.47.12.65-.07.18-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.34.07.12.07.7-.17 1.38z" />
+    </svg>
+    <span
+      class="pointer-events-none hidden sm:block opacity-0 group-hover:opacity-100 translate-x-2 group-hover:translate-x-0 transition-all duration-200 absolute right-16 bg-[#0F1722] text-white font-mono text-[11px] px-3 py-1.5 rounded-lg whitespace-nowrap shadow-lg border border-white/10">WhatsApp</span>
+  </a>
+
+  <script src="assets/js/products-data.js"></script>
+  <script src="assets/js/enquiry.js"></script>
+  <script src="assets/js/products-ui.js"></script>
+  <script>
+    gsap.registerPlugin(ScrollTrigger);
+    window.lenis = new Lenis({ duration: 1.15, easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)), smoothWheel: true });
+    const lenis = window.lenis;
+    lenis.on('scroll', ScrollTrigger.update);
+    gsap.ticker.add((time) => lenis.raf(time * 1000));
+    gsap.ticker.lagSmoothing(0);
+
+    window.addEventListener('scroll', () => {
+      const nav = document.getElementById('mainNav');
+      if (window.scrollY > 80) nav.classList.add('scrolled');
+      else nav.classList.remove('scrolled');
+    });
+
+    function toggleMobileMenu(forceState) {
+      const menu = document.getElementById('mobileMenu');
+      const btn = document.getElementById('mobileMenuBtn');
+      if (!menu || !btn) return;
+      const shouldOpen = typeof forceState === 'boolean' ? forceState : menu.classList.contains('hidden');
+      menu.classList.toggle('hidden', !shouldOpen);
+      btn.setAttribute('aria-expanded', String(shouldOpen));
+      const lines = btn.querySelectorAll('.ham-line');
+      if (shouldOpen) {
+        lines[0].style.transform = 'translateY(8px) rotate(45deg)';
+        lines[1].style.opacity = '0';
+        lines[2].style.transform = 'translateY(-8px) rotate(-45deg)';
+      } else {
+        lines[0].style.transform = '';
+        lines[1].style.opacity = '1';
+        lines[2].style.transform = '';
+      }
+    }
+
+    gsap.from('main > section:first-child img', { scale: 1.07, duration: 1.5, ease: 'power2.out' });
+    gsap.from('.detail-hero', { y: 22, opacity: 0, duration: 1.05, stagger: 0.1, ease: 'expo.out' });
+    gsap.utils.toArray('.detail-reveal').forEach((el) => {
+      gsap.fromTo(el, { y: 28, opacity: 0 }, {
+        y: 0, opacity: 1, duration: 0.7, ease: 'power3.out',
+        scrollTrigger: { trigger: el, start: 'top 88%', once: true }
+      });
+    });
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,346 @@
+﻿<!DOCTYPE html>
+<html lang="en" class="bg-[#09090b] text-white antialiased selection:bg-[#00A8E8] selection:text-white">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog Article | Super Tiles &amp; Marble Pvt. Ltd.</title>
+  <meta name="theme-color" content="#00A8E8" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Poppins', 'system-ui', '-apple-system', 'sans-serif'],
+            display: ['Poppins', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+
+  <style>
+    html, body { overscroll-behavior: none; background-color: #09090b; }
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: #09090b; }
+    ::-webkit-scrollbar-thumb { background: #2c2c35; border-radius: 999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #00A8E8; }
+    .terminal-nav {
+      background: rgba(15, 23, 34, 0.28);
+      backdrop-filter: blur(22px) saturate(180%);
+      -webkit-backdrop-filter: blur(22px) saturate(180%);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.18);
+      transition: background 0.35s ease, border-color 0.35s ease;
+    }
+    .terminal-nav.scrolled {
+      background: rgba(12, 17, 26, 0.48);
+      backdrop-filter: blur(24px) saturate(180%);
+      -webkit-backdrop-filter: blur(24px) saturate(180%);
+      border-color: rgba(255, 255, 255, 0.18);
+    }
+    .nav-dropdown { opacity: 0; visibility: hidden; transform: translateY(8px); transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1); }
+    .nav-item:hover .nav-dropdown { opacity: 1; visibility: visible; transform: translateY(0); }
+  </style>
+</head>
+
+<body class="font-sans text-white overflow-x-hidden">
+
+  <!-- FLOATING FROSTED-GLASS NAVBAR -->
+    <header class="fixed top-5 left-0 right-0 z-50 px-4 flex justify-center pointer-events-none">
+    <nav id="mainNav" class="terminal-nav pointer-events-auto rounded-xl px-3.5 py-3 flex items-center gap-4 lg:gap-6 max-w-6xl w-full justify-between">
+      <a href="index.html" class="flex items-center gap-2.5 pl-1 group shrink-0">
+        <svg viewBox="0 0 260 44" class="h-7 sm:h-8 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="27" fill="#FFFFFF" font-family="'Poppins', sans-serif" font-weight="700" font-size="28" letter-spacing="2">SUPER</text>
+          <text x="1" y="40" fill="rgba(255,255,255,0.78)" font-family="'Poppins', sans-serif" font-weight="600" font-size="6.4" letter-spacing="1.05">PAVERS &amp; PRECAST INFRASTRUCTURE</text>
+          <g transform="translate(152, 2)">
+            <path d="M2 5 L12 3 L11 12 L1 14 Z" fill="#18181b" stroke="rgba(255,255,255,0.3)" stroke-width="0.5"/>
+            <path d="M24 2 L35 0 L34 9 L23 11 Z" fill="#1C9AD6"/>
+            <path d="M36 0 L47 -1 L46 8 L35 9 Z" fill="#1C9AD6"/>
+            <path d="M1 15 L11 13 L10 22 L0 24 Z" fill="#18181b" stroke="rgba(255,255,255,0.3)" stroke-width="0.5"/>
+            <path d="M12 13 L22 11 L21 20 L11 22 Z" fill="#18181b" stroke="rgba(255,255,255,0.3)" stroke-width="0.5"/>
+            <path d="M35 10 L46 9 L45 18 L34 19 Z" fill="#1C9AD6"/>
+            <path d="M0 25 L10 23 L9 32 L-1 34 Z" fill="#8DC63F"/>
+            <path d="M11 23 L21 21 L20 30 L10 32 Z" fill="#18181b" stroke="rgba(255,255,255,0.3)" stroke-width="0.5"/>
+            <path d="M22 21 L33 19 L32 28 L21 30 Z" fill="#18181b" stroke="rgba(255,255,255,0.3)" stroke-width="0.5"/>
+            <path d="M-1 35 L9 33 L8 42 L-2 43 Z" fill="#8DC63F"/>
+            <path d="M10 33 L20 31 L19 40 L9 42 Z" fill="#8DC63F"/>
+            <path d="M21 31 L32 29 L31 38 L20 40 Z" fill="#18181b" stroke="rgba(255,255,255,0.3)" stroke-width="0.5"/>
+            <path d="M33 29 L44 26 L43 35 L32 38 Z" fill="#18181b" stroke="rgba(255,255,255,0.3)" stroke-width="0.5"/>
+          </g>
+        </svg>
+      </a>
+
+      <div id="desktopNavLinks" class="hidden md:flex items-center gap-4 lg:gap-5 text-[13.5px] font-medium text-white/95">
+        <a href="index.html" data-nav="index.html" class="hover:text-[#00A8E8] transition-colors whitespace-nowrap">Home</a>
+        <a href="about.html" data-nav="about.html" class="hover:text-[#00A8E8] transition-colors whitespace-nowrap">About Us</a>
+        <div class="relative nav-item">
+          <a href="products.html" data-nav="products.html" class="hover:text-[#00A8E8] transition-colors flex items-center gap-1 py-1 whitespace-nowrap">
+            Products <svg class="w-3.5 h-3.5 opacity-70" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </a>
+          <div class="nav-dropdown absolute top-full left-0 pt-2 w-60">
+            <div class="rounded-xl bg-[#0F1722] border border-white/15 p-2 shadow-2xl text-xs">
+              <a href="products.html" class="block px-3 py-2 rounded-lg hover:bg-[#00A8E8] hover:text-white transition-colors font-semibold">All Products</a>
+              <a href="products.html?category=pavers" class="block px-3 py-2 rounded-lg hover:bg-[#00A8E8] hover:text-white transition-colors">Pavers</a>
+              <a href="products.html?category=grass-paver" class="block px-3 py-2 rounded-lg hover:bg-[#00A8E8] hover:text-white transition-colors">Grass Paver</a>
+              <a href="products.html?category=paving-tiles" class="block px-3 py-2 rounded-lg hover:bg-[#00A8E8] hover:text-white transition-colors">Paving Tiles</a>
+              <a href="products.html?category=kerb-stone" class="block px-3 py-2 rounded-lg hover:bg-[#00A8E8] hover:text-white transition-colors">Kerb Stone</a>
+              <a href="products.html?category=flag-stone" class="block px-3 py-2 rounded-lg hover:bg-[#00A8E8] hover:text-white transition-colors">Flag Stone</a>
+              <a href="products.html?category=concrete-roofing-tiles" class="block px-3 py-2 rounded-lg hover:bg-[#00A8E8] hover:text-white transition-colors">Concrete Roofing Tiles</a>
+              <a href="products.html?category=precast-products" class="block px-3 py-2 rounded-lg hover:bg-[#00A8E8] hover:text-white transition-colors">Precast Products</a>
+              <a href="products.html?category=innovative-products" class="block px-3 py-2 rounded-lg hover:bg-[#00A8E8] hover:text-white transition-colors">Innovative Products</a>
+            </div>
+          </div>
+        </div>
+        <a href="projects.html" data-nav="projects.html" class="hover:text-[#00A8E8] transition-colors whitespace-nowrap">Projects</a>
+        <div class="relative nav-item">
+          <a href="guide-pavers.html" data-nav="guides" class="hover:text-[#00A8E8] transition-colors flex items-center gap-1 py-1 whitespace-nowrap">
+            Guides <svg class="w-3.5 h-3.5 opacity-70" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </a>
+          <div class="nav-dropdown absolute top-full left-0 pt-2 w-64">
+            <div class="rounded-xl bg-[#0F1722] border border-white/15 p-2 shadow-2xl text-xs">
+              <a href="guide-pavers.html" class="block px-3 py-2 rounded-lg hover:bg-[#00A8E8] hover:text-white transition-colors">Installation Guide - Pavers</a>
+              <a href="guide-tiles.html" class="block px-3 py-2 rounded-lg hover:bg-[#00A8E8] hover:text-white transition-colors">Installation Guide - Tiles</a>
+              <a href="guide-concrete-tiles.html" class="block px-3 py-2 rounded-lg hover:bg-[#00A8E8] hover:text-white transition-colors">Installation Guide - &amp; Concrete Tiles</a>
+            </div>
+          </div>
+        </div>
+        <a href="blog.html" data-nav="blog.html" class="hover:text-[#00A8E8] transition-colors whitespace-nowrap">Blog</a>
+        <a href="faqs.html" data-nav="faqs.html" class="hover:text-[#00A8E8] transition-colors whitespace-nowrap">FAQs</a>
+      </div>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <a href="index.html#quote" class="hidden sm:inline-flex items-center justify-center bg-[#00A8E8] hover:bg-[#1eb8f5] text-white font-mono font-semibold text-[11px] leading-none tracking-wider uppercase px-4 py-2.5 rounded-md transition-all active:scale-95 whitespace-nowrap">
+          GET A QUOTE
+        </a>
+        <a href="contact.html" class="inline-flex items-center justify-center bg-white hover:bg-neutral-200 text-black font-mono font-semibold text-[11px] leading-none tracking-wider uppercase px-4 py-2.5 rounded-md transition-all active:scale-95 whitespace-nowrap">
+          CONTACT US
+        </a>
+        <button id="mobileMenuBtn" type="button" onclick="toggleMobileMenu()" aria-label="Toggle Menu" aria-expanded="false"
+          class="md:hidden w-9 h-9 rounded-md bg-white/15 hover:bg-white/25 border border-white/20 flex flex-col items-center justify-center gap-1.5 transition-all active:scale-95">
+          <span class="ham-line w-4 h-0.5 bg-white rounded-full transition-all duration-300"></span>
+          <span class="ham-line w-4 h-0.5 bg-white rounded-full transition-all duration-300"></span>
+          <span class="ham-line w-4 h-0.5 bg-white rounded-full transition-all duration-300"></span>
+        </button>
+      </div>
+    </nav>
+
+    <div id="mobileMenu" class="md:hidden hidden pointer-events-auto absolute top-full left-4 right-4 mt-2.5 rounded-2xl bg-[#0c111a]/90 backdrop-blur-2xl border border-white/15 p-5 shadow-2xl">
+      <div class="flex flex-col gap-1 text-sm font-medium text-white/90">
+        <a href="index.html" onclick="toggleMobileMenu(false)" class="px-3 py-2.5 rounded-lg hover:bg-white/10 hover:text-[#00A8E8]">Home</a>
+        <a href="about.html" onclick="toggleMobileMenu(false)" class="px-3 py-2.5 rounded-lg hover:bg-white/10 hover:text-[#00A8E8]">About Us</a>
+        <a href="products.html" onclick="toggleMobileMenu(false)" class="px-3 py-2.5 rounded-lg hover:bg-white/10 hover:text-[#00A8E8]">Products</a>
+        <a href="projects.html" onclick="toggleMobileMenu(false)" class="px-3 py-2.5 rounded-lg hover:bg-white/10 hover:text-[#00A8E8]">Projects</a>
+        <a href="guide-pavers.html" onclick="toggleMobileMenu(false)" class="px-3 py-2.5 rounded-lg hover:bg-white/10 hover:text-[#00A8E8]">Guide — Pavers</a>
+        <a href="guide-tiles.html" onclick="toggleMobileMenu(false)" class="px-3 py-2.5 rounded-lg hover:bg-white/10 hover:text-[#00A8E8]">Guide — Tiles</a>
+        <a href="guide-concrete-tiles.html" onclick="toggleMobileMenu(false)" class="px-3 py-2.5 rounded-lg hover:bg-white/10 hover:text-[#00A8E8]">Guide — Concrete Tiles</a>
+        <a href="blog.html" onclick="toggleMobileMenu(false)" class="px-3 py-2.5 rounded-lg hover:bg-white/10 hover:text-[#00A8E8]">Blog</a>
+        <a href="faqs.html" onclick="toggleMobileMenu(false)" class="px-3 py-2.5 rounded-lg hover:bg-white/10 hover:text-[#00A8E8]">FAQs</a>
+        <a href="contact.html" onclick="toggleMobileMenu(false)" class="px-3 py-2.5 rounded-lg hover:bg-white/10 hover:text-[#00A8E8]">Contact Us</a>
+      </div>
+    </div>
+    <script>
+      (function(){
+        var p = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
+        var map = { 'product-detail.html':'products.html', 'project-detail.html':'projects.html', 'blog-detail.html':'blog.html', 'guide-pavers.html':'guides', 'guide-tiles.html':'guides', 'guide-concrete-tiles.html':'guides' };
+        var key = map[p] || p;
+        var el = document.querySelector('#desktopNavLinks a[data-nav="' + key + '"]');
+        if (el) { el.classList.add('text-[#00A8E8]', 'font-semibold'); }
+      })();
+    </script>
+  </header>
+
+  <main>
+    <!-- 1. DARK HERO -->
+    <section class="relative bg-[#09090b] pt-36 sm:pt-44 pb-14 sm:pb-18 px-6 border-b border-white/10 overflow-hidden">
+      <img src="assets/projects/2.jpg" alt="Super Tiles Blog Banner" class="absolute inset-0 w-full h-full object-cover opacity-80" />
+      <div class="absolute inset-0 bg-gradient-to-r from-[#09090b]/80 via-[#09090b]/45 to-[#09090b]/20"></div>
+      <div class="relative z-10 max-w-6xl mx-auto">
+        <h1 id="heroArticleTitle" class="font-display text-3xl sm:text-5xl font-semibold tracking-tight leading-tight text-white drop-shadow-lg">
+          Journey Of Super Tiles!
+        </h1>
+      </div>
+    </section>
+
+    <!-- 2. ARTICLE + SIDEBAR -->
+    <section class="py-16 sm:py-24 px-6 bg-[#f8fafc] text-[#0c1a14]">
+      <div class="max-w-6xl mx-auto grid lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+        <!-- Left Article Content -->
+        <article class="lg:col-span-8 bg-white rounded-2xl border border-neutral-200 p-6 sm:p-10 shadow-sm detail-reveal">
+          <div class="rounded-xl overflow-hidden mb-8 bg-black">
+            <img id="articleImg" src="assets/blog/blog_1.jpg" alt="Article Cover" class="w-full max-h-[440px] object-cover" />
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-3 pb-6 mb-6 border-b border-neutral-200">
+            <div>
+              <h2 id="articleTitle" class="font-display text-2xl sm:text-3xl font-semibold text-[#0c1a14]">Journey Of Super Tiles!</h2>
+              <p id="articleAuthor" class="font-mono text-xs text-black/50 mt-1">by Mr. Sudhakar Mody</p>
+            </div>
+            <a href="blog.html" class="font-mono text-xs uppercase tracking-wider text-[#00A8E8] hover:underline">← Back to Blogs</a>
+          </div>
+
+          <div id="articleBody" class="space-y-5 text-sm sm:text-[15.5px] text-black/75 leading-relaxed"></div>
+        </article>
+
+        <!-- Right Sidebar: Tags + More Articles + CTA -->
+        <aside class="lg:col-span-4 space-y-6 lg:sticky lg:top-28 detail-reveal">
+          <div class="bg-white rounded-2xl border border-neutral-200 p-6 shadow-sm">
+            <h3 class="font-display text-base font-semibold mb-4">Tags</h3>
+            <div id="articleTags" class="flex flex-wrap gap-2"></div>
+          </div>
+
+          <div class="bg-white rounded-2xl border border-neutral-200 p-6 shadow-sm">
+            <h3 class="font-display text-base font-semibold mb-4">More Articles</h3>
+            <div class="space-y-4">
+              <a href="blog-detail.html?post=journey" class="group flex items-center gap-3 p-2 rounded-xl hover:bg-neutral-50 transition-colors">
+                <img src="assets/blog/blog_1.jpg" alt="Journey" class="w-16 h-12 rounded-lg object-cover shrink-0" />
+                <div>
+                  <div class="text-xs font-semibold text-[#0c1a14] group-hover:text-[#00A8E8]">Journey of Super Tiles!</div>
+                  <div class="font-mono text-[10px] text-black/45">by Mr. Sudhakar Mody</div>
+                </div>
+              </a>
+              <a href="blog-detail.html?post=innovation" class="group flex items-center gap-3 p-2 rounded-xl hover:bg-neutral-50 transition-colors">
+                <img src="assets/blog/blog_2.jpg" alt="Innovation" class="w-16 h-12 rounded-lg object-cover shrink-0" />
+                <div>
+                  <div class="text-xs font-semibold text-[#0c1a14] group-hover:text-[#00A8E8]">Innovation at Super Tiles</div>
+                  <div class="font-mono text-[10px] text-black/45">by Mr. Sudhakar Mody</div>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <div class="rounded-2xl bg-[#0F1722] text-white p-6 shadow-lg">
+            <div class="font-mono text-[11px] uppercase tracking-widest text-[#00A8E8] mb-2">PROJECT ENQUIRY</div>
+            <h4 class="font-display text-xl font-semibold mb-2">Need Samples or Pricing?</h4>
+            <p class="text-xs text-white/65 mb-5">Connect with our regional plant team for M30–M50 pavers, SU-COOL tiles, and precast solutions.</p>
+            <a href="contact.html" class="block text-center bg-[#00A8E8] hover:bg-[#1eb8f5] text-white font-mono text-xs font-semibold uppercase tracking-widest py-3 rounded-lg transition-all">
+              Contact Us →
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER + BELOW-FOOTER BANNER -->
+  <footer id="footer" class="bg-[#050507] border-t border-white/10 py-14 px-6">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-white/50 font-mono">
+      <span>© 2026 SUPER TILES &amp; MARBLE PVT. LTD. ALL RIGHTS RESERVED.</span>
+      <span>DESIGN &amp; DEVELOPED BY <a href="https://shapebytes.com/" target="_blank" rel="noopener noreferrer" class="text-[#00A8E8] hover:underline">SHAPEBYTES</a></span>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP BUTTON -->
+  <a href="https://wa.me/919108997242?text=Hello%20Super%20Tiles%2C%20I%20would%20like%20to%20enquire%20about%20your%20products."
+     target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"
+     class="group fixed bottom-5 right-5 z-50 w-14 h-14 rounded-full bg-[#25D366] hover:bg-[#1ebe5d] text-white flex items-center justify-center shadow-[0_10px_30px_rgba(37,211,102,0.4)] transition-all duration-300 hover:scale-105 active:scale-95">
+    <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.81 14.12c-.24.68-1.41 1.31-1.95 1.39-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-2.99 0-1.42.74-2.12 1.01-2.41.26-.29.58-.36.77-.36.19 0 .39.01.56.01.18 0 .42-.07.66.5.24.58.83 2.02.9 2.17.07.15.12.32.02.52-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.36 1.46.3.15.47.12.65-.07.18-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.34.07.12.07.7-.17 1.38z"/></svg>
+    <span class="pointer-events-none hidden sm:block opacity-0 group-hover:opacity-100 translate-x-2 group-hover:translate-x-0 transition-all duration-200 absolute right-16 bg-[#0F1722] text-white font-mono text-[11px] px-3 py-1.5 rounded-lg whitespace-nowrap shadow-lg border border-white/10">WhatsApp</span>
+  </a>
+
+  <script>
+    gsap.registerPlugin(ScrollTrigger);
+    const lenis = new Lenis({ duration: 1.15, easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)), smoothWheel: true });
+    lenis.on('scroll', ScrollTrigger.update);
+    gsap.ticker.add((time) => lenis.raf(time * 1000));
+    gsap.ticker.lagSmoothing(0);
+
+    window.addEventListener('scroll', () => {
+      const nav = document.getElementById('mainNav');
+      if (window.scrollY > 80) nav.classList.add('scrolled');
+      else nav.classList.remove('scrolled');
+    });
+
+    function toggleMobileMenu(forceState) {
+      const menu = document.getElementById('mobileMenu');
+      const btn = document.getElementById('mobileMenuBtn');
+      if (!menu || !btn) return;
+      const shouldOpen = typeof forceState === 'boolean' ? forceState : menu.classList.contains('hidden');
+      menu.classList.toggle('hidden', !shouldOpen);
+      btn.setAttribute('aria-expanded', String(shouldOpen));
+    }
+
+    const blogPosts = {
+      journey: {
+        title: 'Journey Of Super Tiles!',
+        author: 'by Mr. Sudhakar Mody',
+        img: 'assets/blog/blog_1.jpg',
+        tags: ['Journey', 'Manufacturing', 'History', 'Future', 'Growth'],
+        body: `
+          <p>About 35 years ago, Mr. Sudhakar Modi - Chairman of Super Tiles &amp; Marble Private Limited, saw that people in India were not paying attention to exterior flooring as much as they do to interior flooring. With a vision to change this perception in people's minds and become one of the leading Exterior landscape product manufacturers in India, he took a deep dive into the world of manufacturing exterior flooring products and precast concrete products.</p>
+          <blockquote class="border-l-4 border-[#00A8E8] pl-5 py-2 my-6 font-display text-lg sm:text-xl font-semibold text-[#0c1a14] bg-[#00A8E8]/5 rounded-r-xl">
+            "We value relationship more than anything. At Super Tiles you are assured to get the best customer experience"
+          </blockquote>
+          <p>Brick by brick, he paved his way through the pavement industry, expanding in multiple cities across India. The word about quality products at a very competitive price spread like a wildfire. Soon, Super Tiles was the go-to company for all kinds of exterior landscape products amongst the builders of India.</p>
+          <p>Now, with over 6 Manufacturing plants strategically spread out across India, and highly skilled labor, Super Tiles can cater to customers all over the country with competitive logistic cost, prompt and immediate service. Equipped with a large automated capacity, we can fulfill large orders in a short period.</p>
+          <p>The in-house research and development team is always working towards innovating new, efficient, and aesthetic exterior flooring products and efficient service solutions. One of the unique features of Super Tiles is that they can set-up mobile plants at customers' sites, which can reduce the logistic cost significantly.</p>
+          <p>The company is very keen on quality control. All products are tested in modern test laboratories set-up in the factories with the latest testing devices. Each lot of tiles undergoes strict quality-control tests. Equipped with high-quality UK &amp; Italian production machinery and reliable batching and mixing plants, Super Tiles ensures consistency of the products. The steel molds imported from UK &amp; Italy have high dimensional accuracy, which adds to maintain consistency in terms of dimension. Super Tiles has state of the art material handling systems with pallets, forklifts, and crane mounted trucks, which ensures zero damage during movement of the finished products.</p>
+          <p>Innovation at Super Tiles is always a hot topic in the industry. The research and development team always comes up with the best and most efficient products. Super Tiles specializes in providing custom solutions to any kind of flooring issues that the customer faces. Recently, Karle Group of companies had a requirement of terrazzo tile with a groove to give an aesthetic border of different stones. This was achieved and delivered in very short period.</p>
+          <p>Mr. Mody's vision is ever-expanding, and the quality of Super Tiles products is its proof. With a mission of being committed to manufacture and supply the highest quality products all over India, to the complete satisfaction of every customer and thus achieve a leadership position in the market as a reliable Supplier of precast concrete products, Super Tiles is growing every day.</p>
+        `
+      },
+      innovation: {
+        title: 'Innovation At Super Tiles',
+        author: 'by Mr. Sudhakar Mody',
+        img: 'assets/blog/blog_2.jpg',
+        tags: ['Innovation', 'SU-COOL', 'Permeable', 'Cobbles', 'Terrazzo'],
+        body: `
+          <p>At Super Tiles, the research and development team is continuously working to create new innovative products that serve as a solution to a particular problem. In this article, we will go through a few such products made by Super Tiles.</p>
+          <h3 class="font-display text-xl font-semibold text-[#0c1a14] pt-3">Concrete Cobbles:</h3>
+          <p>Super Tiles concrete cobbles are made with extreme trial and error to figure out the best set of shapes and combinations to create aesthetic circular patterns. With these sets of cobbles, one can create innumerable patterns. Multiple shapes and colours available make it possible to create any type of pattern. These cobbles are also available in different surface finish. Shot blasted cobbles look like natural stone and are a great alternative to granite cobbles.</p>
+          <h3 class="font-display text-xl font-semibold text-[#0c1a14] pt-3">Steps &amp; Risers:</h3>
+          <p>In the age of precast concrete products, Super Tiles found that there is a need for a faster way of making steps. That's when the 'Steps &amp; Risers' concept was formulated. After analyzing many different sized steps an average size was determined and considered as standard. This product is a set of 2 precast concrete slabs which form a step. Available in various colors and surface finish.</p>
+          <h3 class="font-display text-xl font-semibold text-[#0c1a14] pt-3">Permeable Pavers:</h3>
+          <p>Super Tiles introduced yet another product called the heavy-duty permeable paver block. These pavers allow water to penetrate through into the underlying ground/base/soil. Heavy-duty and durable, Super Tile permeable paver block can be used for service roads, alleyways, walkways, and parking areas. It looks like a rock but acts like a sponge.</p>
+          <h3 class="font-display text-xl font-semibold text-[#0c1a14] pt-3">Sucool &amp; Sucool Plus – Concrete Cool Tiles:</h3>
+          <p>Super Concrete Cool Tiles (Sucool) that reflect solar heat &amp; help keep the interiors of the building cooler. These heat resistant tiles are suitable for rooftop due to its ability to reflect solar heat. These tiles are made in white cement. These tiles prevents the building from overheating during summer by reducing heat absorption from the roof. These tiles are Eco-friendly and easy for installation and are also suitable for a wide range of hot climate.</p>
+          <div class="p-5 rounded-xl bg-[#00A8E8]/5 border border-[#00A8E8]/20">
+            <div class="font-semibold text-[#0c1a14] mb-2">Advantages:</div>
+            <ul class="list-disc list-inside space-y-1.5 text-sm text-black/75">
+              <li>Water savings from reduced evaporative air conditioning.</li>
+              <li>Reduced electricity usage conserving energy and valuable resources and saving money.</li>
+              <li>Reduced peak electricity demand due to air conditioning in Summer.</li>
+              <li>Lower urban heat island buildup resulting in a cooler environment.</li>
+            </ul>
+          </div>
+          <h3 class="font-display text-xl font-semibold text-[#0c1a14] pt-3">Terrazzo Paving Slab:</h3>
+          <p>These are large paving slabs with 2-inch wide and 1-inch deep groove near the border allowing another stone slab to be inserted to create an aesthetic border look. This was conceptualised and made as per the requirement of Karle Group. Available in both smooth and shot blasted finish.</p>
+          <h3 class="font-display text-xl font-semibold text-[#0c1a14] pt-3">Embossed &amp; Debossed Paving Slabs:</h3>
+          <p>These are special type of concrete paving slabs where the mould will have a provision such that any pattern can be embossed or debossed over the paving slabs allowing a new style of slabs. There is no limitation as to what design can be embossed or debossed which allows for highly creative paving slabs.</p>
+        `
+      }
+    };
+
+    const params = new URLSearchParams(window.location.search);
+    const postKey = params.get('post') === 'innovation' ? 'innovation' : 'journey';
+    const post = blogPosts[postKey];
+
+    document.title = `${post.title} | Super Tiles Blog`;
+    const crumbEl = document.getElementById('crumbTitle');
+    if (crumbEl) crumbEl.textContent = post.title;
+    document.getElementById('heroArticleTitle').textContent = post.title;
+    document.getElementById('articleTitle').textContent = post.title;
+    document.getElementById('articleAuthor').textContent = post.author;
+    document.getElementById('articleImg').src = post.img;
+    document.getElementById('articleImg').alt = post.title;
+    document.getElementById('articleBody').innerHTML = post.body;
+    document.getElementById('articleTags').innerHTML = post.tags.map(t => `<span class="px-3.5 py-1.5 rounded-full border border-neutral-200 text-xs font-mono text-black/65 hover:border-[#00A8E8] hover:text-[#00A8E8] transition-colors">${t}</span>`).join('');
+
+    gsap.from('main > section:first-child img', { scale: 1.07, duration: 1.5, ease: 'power2.out' });
+    gsap.from('#heroArticleTitle', { y: 22, opacity: 0, duration: 1.05, ease: 'expo.out' });
+    gsap.fromTo('.detail-reveal', { y: 28, opacity: 0 }, { y: 0, opacity: 1, duration: 0.85, stagger: 0.14, ease: 'expo.out' });
+  </script>
+</body>
+</html>
+
